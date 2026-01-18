@@ -1,0 +1,46 @@
+.newsHeader {
+    display: flex;
+    text-align: start;
+    gap: 20px;
+}
+
+.newsHeader p {
+    margin: 0;
+    font-size: small;
+    color: grey;
+}
+.newsText {
+    text-align: start;
+    word-break: break-all;
+}
+
+.newsFooter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.newsFooter-actions span {
+    display: flex;
+    gap: 5px;
+}
+
+.newsFooter-actions {
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.news {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+    margin-bottom: 10px;
+    border-radius: 16px;
+}
+
+.news hr {
+    width: 100%;
+}
